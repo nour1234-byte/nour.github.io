@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>العروض - متجر اللبس الشرعي</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body >
+
+<header>
+    <h1>MODEST STYLE</h1>
+    <div>
+        <a href="index.html">الرئيسية</a><br>
+        <a href="products.html">المنتجات</a><br>
+        <a href="offers.html">العروض</a><br>
+        <a href="about.html">عنّا</a><br>
+        <a href="contact.html">تواصل</a>
+    </div>
+
+</header>
+
+<section class="offers">
+    <h2>العروض الخاصة</h2>
+    <div class="offer-item">
+        <p>خصم 50% على الكولكشن الصيفي</p>
+        <div class="countdown" id="countdown">00:00:00</div>
+        <div><h1>SALE:
+    استمتعي باقوي خصومات علي موديلات الموديست ....خامات راقيه وبافضل الاسعار
+</h1></div>
+    </div>
+</section>
+
+<script>
+let seconds=3600;
+    function updateCountdown() {
+        let h = Math.floor(seconds / 3600);
+        let m = Math.floor((seconds % 3600) / 60);
+        let s = seconds % 60;
+
+     countdown.textContent =
+      h.toString().padStart(2,'0') + ":" +
+    m.toString().padStart(2,'0') + ":" +
+    s.toString().padStart(2,'0');
+        if(seconds > 0){seconds--; }
+    }
+
+    setInterval(updateCountdown, 1000);
+</script>
+
+</body>
+</html>

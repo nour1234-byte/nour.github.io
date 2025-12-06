@@ -1,0 +1,250 @@
+
+.name-page {
+    text-align: center;
+    margin-top: 100px;
+}
+
+.name-page h1 {
+    font-size: 50px;
+    color: #000000;
+    border-style: solid;
+    border-width: 8px;
+    background-color: #fff9f9;
+    border-radius: 50px;
+}
+
+.name-page p {
+    font-size: 20px;
+    margin-top: 15px;
+    color: #000000;
+     border-style: solid;
+    border-width: 8px;
+    background-color: #fff9f9;
+    border-radius: 50px;
+}
+* {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-image: url ('modest-wear-website/images/images/BACC.IMG');
+  color: #dfdcdc;
+}
+
+header {
+    background: #dbdbdb;
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 {
+    color: #ffffff;
+    margin-bottom: 10px;
+}
+
+div a {
+    color: #000000;
+    margin: 10px;
+    text-decoration: none;
+    font-size: 20px;
+    transition: 0.3s;
+     
+}
+
+div a:hover {
+    color: #ffffff;
+}
+
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+    background-size: cover;
+    background-position: center;
+    color: #ffffff;
+     margin: 0;
+   font-size: 20px; 
+    
+}
+
+.hero h2 {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    font-size: 30px;
+    margin-bottom: 20px;
+    color: #000000;
+    font-style: italic;
+     font-family: Arial, Helvetica, sans-serif;
+}
+
+.btn {
+    background: #bebaba;
+    color: #000000;
+    padding: 12px 25px;
+    text-decoration: none;
+    font-size: 20px;
+    border-radius: 10px;
+    transition: 10PX;
+}
+
+.btn:hover {
+    background: #e9e3e3;
+}
+products {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.products h2 {
+    font-size: 36px;
+    margin-bottom: 30px;
+    color: #2c3e50;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.product {
+    background: #fff;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.product img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.product p {
+    margin-top: 10px;
+    font-size: 18px;
+    color: #333;
+}
+
+.product:hover {
+    transform: translateY(-10px);
+        box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+}
+.offers {
+    text-align: center;
+    padding: 50px 20px;
+color: #fff9f9;
+text-transform: uppercase;
+letter-spacing: 10px;
+border-color: #000000;
+border-style: solid;
+border-width: 8px;
+
+}
+.offers p{color: #000000;
+font-size: 30px;
+font-family: Arial, Helvetica, sans-serif;
+
+
+}
+.offers h1{
+    color: #000000;
+text-transform: uppercase;
+letter-spacing: 10px;
+
+border-style: solid;
+border-width: 8px;
+}
+.offers h2 {
+    font-size: 36px;
+    margin-bottom: 30px;
+    color: #1f2225;
+
+}
+
+.offer-item {
+    background: #e0d3d3;
+    display: inline-block;
+    padding: 20px 40px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    font-size: 15px;
+}
+     
+
+.countdown {
+    margin-top: 10px;
+    font-size: 28px;
+    font-weight: bold;
+    color: #000000;
+}
+.about {
+    text-align: center;
+    padding: 50px 20px;
+font-size: 30px;
+background-color: #fff;
+
+}
+.about h2 {
+    font-size: 36px;
+    margin-bottom: 20px;
+    color: #d60c0c;
+    
+}
+
+.about p {
+    font-size: 30px;
+    margin-bottom: 20px;
+    line-height: 1.6;
+    color: #000000;
+}
+
+.about img {
+    width: 70%;
+    height: 70%;
+    border-radius: 20px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+
+}
+.contact {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.contact h2 {
+    font-size: 36px;
+    margin-bottom: 30px;
+    color: #000000;
+}
+
+.contact input, .contact textarea {
+    width: 50%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    border: 1px solid #070707;
+    font-size: 16px;
+}
+
+.contact textarea {
+    height: 120px;
+}
+
+.contact button {
+    background: #d77b8a;
+    color: #fff;
+    padding: 12px 25px;
+    font-size: 18px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.contact button:hover {
+background: #d77b8a;
+}
